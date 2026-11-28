@@ -1,10 +1,9 @@
 * {
   box-sizing: border-box;
 }
-
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   background: darkgreen;
   color: darkgreen;
 }
@@ -13,10 +12,18 @@ body {
 
 
 
+
+
+
+
+
+
+
+
+
 .glava {
-  padding: 15px 25px;
-}
-.meni {
+  padding: 16px 24px;
+}.meni {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -26,14 +33,12 @@ body {
   border-radius: 10px;
   padding: 12px 20px;
 }
-
 .logotip {
-  font-size: 25px;
+  font-size: 26px;
   font-weight: bold;
   color: darkgreen;
   text-decoration: none;
 }
-
 .meni ul {
   display: flex;
   flex-wrap: wrap;
@@ -41,14 +46,17 @@ body {
   list-style: none;
   margin: 0;
   padding: 0;
-}.meni ul a {
+}
+.meni ul a {
   color: darkgreen;
   text-decoration: none;
   font-size: 15px;
 }
+
 .meni ul a:hover {
   text-decoration: underline;
 }
+
 
 
 
@@ -67,15 +75,92 @@ body {
 .gumb-meni {
   background: darkgreen;
   color: honeydew;
-  padding: 10px 16px;
+  padding: 10px 18px;
   border-radius: 6px;
   text-decoration: none;
   font-size: 15px;
 }
-
-
-
-
+img { max-width: 100%; }
+.naslovnica {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+}
+.naslovnica-levo {
+  flex: 3;}
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+  font-size: 64px;
+  line-height: 1.1;
+  margin: 0;
+}
+h1 span {
+  display: block;
+  width: fit-content;
+  background: greenyellow;
+  padding: 6px 20px;
+  border-radius: 10px;
+}
+.vrstica2 {
+  margin-left: 20%;
+}
+.vrstica3 {
+  margin-left: 40%;
+}
+.naslovnica-spodaj {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-top: 24px;
+}
+.naslovnica-spodaj img {
+  width: 50%;
+  border-radius: 10px;
+}
+.naslovnica-spodaj p {
+  color: honeydew;
+  font-size: 18px;
+  line-height: 1.5;}
+.gumb {
+  display: inline-block;
+  background: greenyellow;
+  color: darkgreen;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}.gumb:hover {
+  background: honeydew;
+}
+.graf {
+  flex: 1;
+  background: seagreen;
+  border-radius: 10px;
+  padding: 20px;
+  color: honeydew;
+  align-self: flex-start;
+}
+.graf-naslov {
+  margin-top: 0;
+  font-size: 14px;
+}
+.stolpci {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 160px;
+  border-bottom: 1px solid greenyellow;
+}
+.stolpci div {
+  flex: 1;
+  background: greenyellow;
+  border-radius: 3px 3px 0 0;
+}
+.graf-opis {
+  font-size: 12px;
+  margin-bottom: 0;
+}
 
 
 
@@ -102,11 +187,8 @@ body {
   border-top: 1px solid seagreen;
   margin-top: 40px;
 }
-
 .noga p {
   margin: 0;
 }
-
 .noga strong {
-  color: greenyellow;
-}
+  color: greenyellow;}
