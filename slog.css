@@ -14,9 +14,10 @@ body {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 12px;
-  background: honeydew;
+  background: white;
   border-radius: 10px;
-  padding: 12px 20px;}
+  padding: 12px 20px;
+}
 .logotip {
   font-size: 26px;
   font-weight: bold;
@@ -34,44 +35,17 @@ body {
   text-decoration: none;
   font-size: 15px;
 }
-.meni ul a:hover {
-  text-decoration: underline;
-}
-
-
-
-
-
-
 .meni ul a.trenutna {
   font-weight: bold;
-  border-bottom: 2px solid darkgreen;
-}
+  border-bottom: 2px solid darkgreen;}
 .gumb-meni {
   background: darkgreen;
-  color: honeydew;
+  color: white;
   padding: 10px 18px;
   border-radius: 6px;
   text-decoration: none;
   font-size: 15px;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 img {
   max-width: 100%;
 }
@@ -79,29 +53,20 @@ img {
   display: flex;
   gap: 24px;
   padding: 24px;
-}
-.naslovnica-levo {
+}.naslovnica-levo {
   flex: 3;}
 h1 {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, serif;
   font-weight: normal;
   font-size: 64px;
   line-height: 1.1;
   margin: 0;}
-
-
-
-
-
-
-
 h1 span {
   display: block;
   width: fit-content;
   background: greenyellow;
   padding: 6px 20px;
-  border-radius: 10px;
-}
+  border-radius: 10px;}
 .vrstica2 {
   margin-left: 20%;
 }
@@ -117,21 +82,10 @@ h1 span {
   width: 50%;
   border-radius: 10px;}
 .naslovnica-spodaj p {
-  color: honeydew;
+  color: white;
   font-size: 18px;
   line-height: 1.5;
 }
-
-
-
-
-
-
-
-
-
-
-
 .gumb {
   display: inline-block;
   background: greenyellow;
@@ -140,28 +94,13 @@ h1 span {
   border-radius: 6px;
   text-decoration: none;
   font-weight: bold;
-}.gumb:hover {
-  background: honeydew;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
 .graf {
   flex: 1;
   background: seagreen;
   border-radius: 10px;
   padding: 20px;
-  color: honeydew;
+  color: white;
   align-self: flex-start;}
 .graf-naslov {
   margin-top: 0;
@@ -176,39 +115,22 @@ h1 span {
 .stolpci div {
   flex: 1;
   background: greenyellow;
-  border-radius: 3px 3px 0 0;
+  border-radius: 3px;
 }
 .graf-opis {
   font-size: 12px;
   margin-bottom: 0;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
 .o-nas {
   padding: 24px;
 }.besedilo {
   max-width: 750px;
   margin: 24px 0;}
 .besedilo p {
-  color: honeydew;
+  color: white;
   font-size: 18px;
   line-height: 1.6;
 }
-
-
-
-
 .ponudba {
   padding: 24px;
 }
@@ -220,40 +142,62 @@ h1 span {
 }.izbira {
   flex: 1;
   min-width: 250px;
-  background: honeydew;
+  background: white;
   border-radius: 10px;
   padding: 24px;}
 .izbira h2 {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, serif;
   font-weight: normal;
   font-size: 28px;
-  margin-top: 0;
-}
+  margin-top: 0;}
 .izbira p {
   font-size: 17px;
   line-height: 1.5;
   margin-bottom: 0;
 }
-
-
-
-
-
-
-
-
-
-.noga {
+.kontakt {
+  padding: 24px;}
+.kontakt-uvod {
+  color: white;
+  font-size: 18px;
+  max-width: 600px;
+}.obrazec {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 500px;
+  background: white;
+  border-radius: 10px;
+  padding: 24px;
+}
+.obrazec label {
+  font-weight: bold;
+}
+.obrazec input,.obrazec textarea {
+  padding: 10px;
+  border: 1px solid darkgreen;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 16px;
+  margin-bottom: 8px;
+}.obrazec button {
+  background: darkgreen;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+}.noga {
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px;
   padding: 20px 24px;
-  color: honeydew;
+  color: white;
   border-top: 1px solid seagreen;
   margin-top: 40px;
 }.noga p {
-  margin: 0;
-}.noga strong {
-  color: greenyellow;
-}
+  margin: 0;}
+.noga strong {
+  color: greenyellow;}
